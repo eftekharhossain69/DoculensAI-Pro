@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+pydantic
+google-genai
+pytesseract
+opencv-python-headless
+pillow
+pymupdf
+python-docx
+openpyxl
+reportlab
+# Optional, heavy (installs PyTorch, ~2 GB). Tesseract alone works without it.
+# easyocr
