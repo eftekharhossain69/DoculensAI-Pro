@@ -442,7 +442,7 @@ export default function Home() {
                       </div>
                       <div>
                         <h4 style={{ margin: '0 0 0.25rem', color: '#64748b', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Description</h4>
-                        <p style={{ margin: 0, color: '#334155', lineHeight: 1.6 }}>{item.ai?.detailed_description}</p>
+                        <p style={{ margin: 0, color: '#334155', lineHeight: 1.6 }}>{item.ai?.description}</p>
                       </div>
                       {item.ai?.objects && (
                         <div>
