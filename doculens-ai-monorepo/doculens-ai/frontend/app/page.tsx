@@ -95,7 +95,9 @@ export default function Home() {
           const data = await res.json();
           analyzed.push({ name: file.name, preview: previews[i], ai: data.result });
         } catch (err: any) {
-          analyzed.push({ name: file.name, preview: previews[i], err: 'AI extraction failed' });
+          let realMsg = err.message || 'AI extraction failed';
+          try { realMsg = JSON.parse(realMsg).error || realMsg; } catch {}
+          analyzed.push({ name: file.name, preview: previews[i], err: realMsg });
         }
       }
       setAiResults(analyzed);
